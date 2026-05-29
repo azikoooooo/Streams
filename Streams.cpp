@@ -81,8 +81,8 @@ public:
 int main() {
     Company company;
 
-    company.hireUp(new Applier("Ceyhun", 18, "IT", "Empty1"));
-    company.hireUp(new Applier("Sebine", 17, "Designer", "Empty2"));
+    company.hireUp(new Applier("Imran", 22, "Engineer", "Empty1"));
+    company.hireUp(new Applier("Ayla", 19, "IT", "Empty2"));
 
     company.writeToFile("company.txt");
 
